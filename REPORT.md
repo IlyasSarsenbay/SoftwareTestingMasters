@@ -92,8 +92,8 @@ Start the local target in one PowerShell window:
 In a second PowerShell window, run the six local load levels:
 
 ```powershell
-Set-Location C:\Users\ASUS\Desktop\SOFTWARE\sis4
+Set-Location .\sis4
 .\run-load-levels.ps1
 ```
 
-The script checks that the target is available at `127.0.0.1:8000` and runs six 60-second Locust headless tests. Stop the target with Ctrl+C when the runs finish.
+The script checks that the expected target is available at `127.0.0.1:8000`, then runs the five regular levels for 60 seconds each and the 80-user acceptance level for 65 seconds total (ramp-up plus 60 seconds sustained). Stop the target with Ctrl+C when the runs finish.
